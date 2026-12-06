@@ -31,7 +31,7 @@ const validation = (person_name, designation, company, mobile, email) => {
     }
 
     if (!/^\d{6,10}$/.test(mobile)) {
-        document.querySelector(".error-badge.phone").textContent = "Enter 6 to 10 digits only";
+        document.querySelector(".error-badge.phone").textContent = "Enter 10 digits only";
         return 0;
     }
 
