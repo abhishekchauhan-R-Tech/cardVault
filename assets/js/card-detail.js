@@ -19,7 +19,6 @@ const selectedContact = contacts.find(
     contact => String(contact.id) === selectedId
 );
 
-
 // Step 5: Check whether contact exists
 if (!selectedContact) {
 
@@ -76,7 +75,6 @@ if (!selectedContact) {
         website.removeAttribute("href");
 
     }
-
 
     // Step 10: Generate Profile Initials
 

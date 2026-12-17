@@ -1,5 +1,4 @@
-
-//       Favourite Card Functionality
+//Favourite Card Functionality
 
 // Step 1: Select HTML Elements
 
@@ -24,11 +23,9 @@ const favouriteContacts = contacts.filter((contact) => {
 
 });
 
-
 // Step 4: Display Favourite Count
 
 favoriteCount.innerText = favouriteContacts.length;
-
 
 // Step 5: Display Favourite Cards
 
@@ -128,7 +125,6 @@ let displayFavouriteCards = (filteredContacts = favouriteContacts) => {
                     Favourite ⭐
                 </span>
 
-            
             </div>
 
         </article>

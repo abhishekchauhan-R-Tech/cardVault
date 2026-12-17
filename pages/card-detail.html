@@ -6,9 +6,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Sarah Jenkins - Digital Business Card Details and Follow-up Notes.">
   <title>CardVault</title>
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
   <!-- icon -->
-  <link rel="icon" href="assets/icons/phone-book.png">
+  <link rel="icon" href="../assets/icons/phone-book.png">
 </head>
 
 <body>
@@ -16,13 +16,13 @@
 
     <!-- Mobile Top App Bar -->
     <header class="mobile-top-bar" aria-label="Mobile Navigation Bar">
-      <a href="index.html" class="mobile-brand">
-        <img src="assets/images/logo.svg" alt="CardVault Logo">
+      <a href="../index.html" class="mobile-brand">
+        <img src="../assets/images/logo.svg" alt="CardVault Logo">
       </a>
-  
+
 
       <a href="#" class="btn btn-primary edit-card-link">
-        <img src="assets/icons/edit.svg" alt="" width="18" height="18">
+        <img src="../assets/icons/edit.svg" alt="" width="18" height="18">
         <span>Edit Card</span>
       </a>
     </header>
@@ -30,15 +30,15 @@
     <!-- Sidebar Navigation (Desktop fixed left, Mobile fixed bottom) -->
     <aside class="sidebar" aria-label="Main Navigation Sidebar">
       <div class="sidebar-header">
-        <a href="index.html" class="sidebar-brand">
-          <img src="assets/images/logo.svg" alt="CardVault Logo">
+        <a href="../index.html" class="sidebar-brand">
+          <img src="../assets/images/logo.svg" alt="CardVault Logo">
         </a>
       </div>
 
       <nav class="sidebar-nav" aria-label="Application menu">
         <span class="nav-label">Navigation</span>
 
-        <a href="index.html" class="nav-link">
+        <a href="../index.html" class="nav-link">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
             stroke-linejoin="round" aria-hidden="true">
             <rect width="7" height="9" x="3" y="3" rx="1" />
@@ -49,7 +49,7 @@
           <span>Dashboard</span>
         </a>
 
-        <a href="cards.html" class="nav-link active" aria-current="page">
+        <a href="../pages/cards.html" class="nav-link active" aria-current="page">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
             stroke-linejoin="round" aria-hidden="true">
             <rect width="18" height="18" x="3" y="3" rx="2" />
@@ -62,7 +62,7 @@
           <span class="nav-badge" id="sidebar-count"></span>
         </a>
 
-        <a href="add-card.html" class="nav-link">
+        <a href="../pages/add-card.html" class="nav-link">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
             stroke-linejoin="round" aria-hidden="true">
             <rect width="18" height="14" x="3" y="5" rx="2" />
@@ -72,7 +72,7 @@
           <span>Add Card</span>
         </a>
 
-        <a href="favourite-card.html" class="nav-link">
+        <a href="../pages/favourite-card.html" class="nav-link">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
             stroke-linejoin="round" aria-hidden="true">
             <polygon
@@ -95,50 +95,46 @@
     <!-- Main Content Area -->
     <div class="main-wrapper">
 
-          <!-- Sticky Desktop Header -->
-          <header class="top-header">
+      <!-- Sticky Desktop Header -->
+      <header class="top-header">
         <div class="header-left">
           <h1 class="header-title">Contact Overview</h1>
           <p class="header-subtitle" id="details-subtitle"></p>
         </div>
-        
+
         <div class="header-actions">
-          <a href="cards.html" class="btn btn-outline">
-            <img src="assets/icons/arrow-left.svg" alt="" width="18" height="18">
+          <a href="../pages/cards.html" class="btn btn-outline">
+            <img src="../assets/icons/arrow-left.svg" alt="" width="18" height="18">
             <span>Back to Contacts</span>
           </a>
-          <!-- <a href="edit-card.html" class="btn btn-primary">
-            <img src="assets/icons/edit.svg" alt="" width="18" height="18">
-            <span>Edit Card</span>
-          </a> -->
 
           <a href="#" class="btn btn-primary edit-card-link">
-            <img src="assets/icons/edit.svg" alt="" width="18" height="18">
+            <img src="../assets/icons/edit.svg" alt="" width="18" height="18">
             <span>Edit Card</span>
           </a>
         </div>
-          </header>
+      </header>
 
-          <!-- Main Content Container -->
-        <main class="main-content">
+      <!-- Main Content Container -->
+      <main class="main-content">
 
-          <!-- Back Link Navigation -->
-          <a href="cards.html" class="details-nav-back">
+        <!-- Back Link Navigation -->
+        <a href="../pages/cards.html" class="details-nav-back">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
             stroke-linejoin="round" aria-hidden="true">
             <line x1="19" x2="5" y1="12" y2="12" />
             <polyline points="12 19 5 12 12 5" />
           </svg>
           <span>Back to All Contacts</span>
-          </a>
+        </a>
 
-          <!-- Detailed Card & Follow-up Information Layout Grid -->
-          <section class="details-layout-grid" aria-label="Contact Information and Notes">
+        <!-- Detailed Card & Follow-up Information Layout Grid -->
+        <section class="details-layout-grid" aria-label="Contact Information and Notes">
 
-            <!-- Column 1: Profile & Contact Details -->
-            <article class="details-info-column">
+          <!-- Column 1: Profile & Contact Details -->
+          <article class="details-info-column">
 
-                   <div class="details-profile-header">
+            <div class="details-profile-header">
               <div id="details-avatar" class="details-avatar-lg avatar-sarah" aria-hidden="true"></div>
               <div class="details-meta-title">
                 <div class="details-title-row">
@@ -147,10 +143,10 @@
                 </div>
                 <p id="details-role-company"></p>
               </div>
-                     </div>
+            </div>
 
-                     <!-- Details Sections List -->
-                     <div class="details-sections-list">
+            <!-- Details Sections List -->
+            <div class="details-sections-list">
 
               <!-- Phone -->
               <div class="details-section-block">
@@ -192,14 +188,14 @@
                 </div>
               </div>
 
-                    </div>
+            </div>
 
-            </article>
+          </article>
 
-            <!-- Column 2: Notes, Follow-up & Action Controls -->
-            <article class="details-info-column">
+          <!-- Column 2: Notes, Follow-up & Action Controls -->
+          <article class="details-info-column">
 
-                     <div>
+            <div>
               <h2 style="font-size: 1.15rem; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"
                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -228,10 +224,10 @@
                     design token performance next Tuesday. Follow up on joint Q3 roadmap sync.</span>
                 </div>
               </div>
-                     </div>
+            </div>
 
-                    <!-- Tags / Sectors -->
-                     <div class="details-section-block">
+            <!-- Tags / Sectors -->
+            <div class="details-section-block">
               <span class="details-section-label">Tags &amp; Industry Categories</span>
               <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.25rem;">
                 <span class="badge badge-blue">Cloud Infrastructure</span>
@@ -239,41 +235,38 @@
                 <span class="badge badge-gray">SaaStr 2026</span>
                 <span class="badge badge-amber">High Priority</span>
               </div>
-                     </div>
+            </div>
 
-                    <a href="#" class="btn btn-primary edit-card-link">
-                       <img src="assets/icons/edit.svg" alt="" width="18" height="18">
-                       <span>Edit Card</span>
-                    </a>
-
+            <a href="#" class="btn btn-primary edit-card-link">
+              <img src="../assets/icons/edit.svg" alt="" width="18" height="18">
+              <span>Edit Card</span>
+            </a>
 
             <!-- 3. Share -->
             <a id="share-card-link"
               href="mailto:?subject=Business%20Card%20-%20Sarah%20Jenkins&amp;body=Here%20is%20the%20digital%20business%20card%20for%20Sarah%20Jenkins%20(Horizon%20Cloud)%3A%20sarah.j%40horizoncloud.io%2C%20%2B1%20(555)%20234-5678"
               class="btn btn-outline" title="Share contact via email">
-              <img src="assets/icons/share.svg" alt="" width="18" height="18">
+              <img src="../assets/icons/share.svg" alt="" width="18" height="18">
               <span>Share Card</span>
             </a>
 
             <!-- 5. Delete -->
             <button type="button" id="delete-btn" class="btn btn-danger" title="Remove this contact">
-              <img src="assets/icons/trash.svg" alt="" width="18" height="18">
+              <img src="../assets/icons/trash.svg" alt="" width="18" height="18">
               <span>Delete Card</span>
-          
-          
             </button>
 
-            </article>
+          </article>
 
-          </section>
+        </section>
 
-        </main>
+      </main>
 
     </div>
 
-   
+
   </div>
-  
+
   <!-- Delete Confirmation Modal -->
 
   <div id="delete-modal-overlay" class="modal-overlay" role="dialog" aria-modal="true"
@@ -325,8 +318,9 @@
   </div>
 
 
-  <script src="assets/js/card-detail.js"></script>
-  <script src="assets/js/delete.js"></script>
+  <script src="../assets/js/card-detail.js"></script>
+  <script src="../assets/js/delete.js"></script>
 
 </body>
+
 </html>

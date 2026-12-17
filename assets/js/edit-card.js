@@ -86,8 +86,6 @@ const updateContact = (e) => {
     email: email.value.trim(),
     website: website.value.trim()
 
-
-
   };
 
   // Update Existing Contact
@@ -99,7 +97,6 @@ const updateContact = (e) => {
   localStorage.setItem("contacts", JSON.stringify(contacts));
 
   // Redirect To Details Page
-
   window.location.href = `card-detail.html?id=${editId}`;
 
 };
